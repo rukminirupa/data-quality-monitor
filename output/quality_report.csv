@@ -1,0 +1,4 @@
+timestamp,metric,value,threshold,status
+2026-02-11 15:27:05,duplicate_count,0,0,PASS
+2026-02-11 15:27:05,null_percentage,0,5,PASS
+2026-02-11 15:27:05,negative_balance_percentage,0,10,PASS
