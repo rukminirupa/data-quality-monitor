@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 Data Quality Monitoring & Alert System
 Overview
 
@@ -42,3 +43,6 @@ alert_log.txt – generated only when thresholds fail
 Run the Project
 pip install -r requirements.txt
 python -m src.main
+=======
+# data-quality-monitor
+>>>>>>> fcc9555b9e6707c80c7d0845fa590452162a98f1
